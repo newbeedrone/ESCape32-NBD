@@ -52,3 +52,7 @@
 
 #define TIM1_CCR5 MMIO32(TIM1_BASE + 0x48)
 #define TIM_CCER_CC5E 0x10000
+
+#ifdef USE_SPIN32
+void stspin32g4_init(void);
+#endif
